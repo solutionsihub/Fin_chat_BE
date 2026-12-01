@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "origin": {
+    "base_url": "https://api.anthropic.com"
+  },
+  "resources": {
+    "./agents/coordinator.md": {
+      "kind": "agent",
+      "id": "agent_01K3Py3zoXid8htzkgybEdjP",
+      "version": "1",
+      "hash": "eb2fdd66d52e02518f8f5721b282e205",
+      "remote_hash": "333a5e1086ddde804b511eb0217019d7",
+      "stamp": "1"
+    },
+    "./agents/finance.md": {
+      "kind": "agent",
+      "id": "agent_012FMRUkoVPUbdAaHVUfs287",
+      "version": "1",
+      "hash": "7ee1bc0a96acb46957c93efb1d2383c0",
+      "remote_hash": "3da76c2fa15e30bdba4522ae54a236c8",
+      "stamp": "1"
+    },
+    "./agents/general.md": {
+      "kind": "agent",
+      "id": "agent_01JBGADoRGFKoXpgNQMB7pD1",
+      "version": "1",
+      "hash": "d99912257252c2b79e870ea22bc183b0",
+      "remote_hash": "f16a9a47277537bad1789fc84e82e8f2",
+      "stamp": "1"
+    },
+    "./agents/skills/comparison_analytics": {
+      "kind": "skill",
+      "id": "skill_01CVeRNzJAxgLFEo9Qf8jkPb",
+      "version": "skver_01485FcqzieEbTDWx1GvdYG8",
+      "hash": "e0ad11f220be3bf70fe02ef884d9653c"
+    },
+    "./agents/skills/finance_response": {
+      "kind": "skill",
+      "id": "skill_01CH66ahK3wrHPsaC3tKVLbr",
+      "version": "skver_017Tv2vguorojpLHgW4MZkKo",
+      "hash": "ad346c9b46c3e4bc603807e4f34c8a62"
+    },
+    "./agents/skills/financial_formulas": {
+      "kind": "skill",
+      "id": "skill_01M7YU5sz4uww5ZFqazaUxcr",
+      "version": "skver_012FZaLDr7yLTiEpaf1VBC7f",
+      "hash": "27810daeabdaee9221219bf065fea583"
+    },
+    "./agents/skills/financial_ratios": {
+      "kind": "skill",
+      "id": "skill_017j4cpqTuYxRTfeJY3hEw12",
+      "version": "skver_01QJQAq44Hr9GWuqThZPdewT",
+      "hash": "35c3010f48dd9349213de3054ba2a32b"
+    },
+    "./agents/skills/inventory_costing": {
+      "kind": "skill",
+      "id": "skill_01LP7KKuZsDzSXmXhNtDSseu",
+      "version": "skver_018MiR6QvE7zEvKxvdAJimYi",
+      "hash": "3c42e7bcd3c2670b15f63420f74c24ad"
+    },
+    "./agents/skills/procurement_analytics": {
+      "kind": "skill",
+      "id": "skill_016xoqPHsv4KcQPxSPG7ivzK",
+      "version": "skver_01MD7FVdeCCbfzZrpzSDJpJN",
+      "hash": "36573668b3ddb07f53963f23b3501046"
+    },
+    "./agents/skills/procurement_reconciliation": {
+      "kind": "skill",
+      "id": "skill_01N5xXNtW6wNdRQJX4bHd1tN",
+      "version": "skver_0188cevVTH597wQBS7kpyYyx",
+      "hash": "2adba2cfb09e303d92f4bae3d4abcf28"
+    },
+    "./agents/skills/ranking_analytics": {
+      "kind": "skill",
+      "id": "skill_01VM6MTeXHaMMubgoZEa94jZ",
+      "version": "skver_0167Mgwa82NS6eX8TrLpqnrv",
+      "hash": "a6376288931d53095a6a91ec4ca618e3"
+    },
+    "./agents/skills/time_series_analytics": {
+      "kind": "skill",
+      "id": "skill_01EdRpBNYn7Q6az72V4HCyQu",
+      "version": "skver_01YHzBYdf8QSrkkta94erXhj",
+      "hash": "e9ca70f36bd53709fbc50f3672bf7cf6"
+    },
+    "./agents/skills/visualization_intent": {
+      "kind": "skill",
+      "id": "skill_01FViJWPCyHGmQxMfTHUADds",
+      "version": "skver_01BqFVhE4x4MHHezxPSvT4WC",
+      "hash": "7d908481c709eaf92d6e01c355ae0953"
+    }
+  }
+}
